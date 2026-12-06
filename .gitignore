@@ -1,0 +1,17 @@
+# build output
+/nai_qq_bot.exe
+/obj_check/
+*.o
+*.obj
+*.exe
+
+# runtime data / caches
+/cache/
+/tts_cache/
+/logs/
+
+# IDE
+/.idea/
+
+# local runtime config containing credentials
+/config/app_config.json
